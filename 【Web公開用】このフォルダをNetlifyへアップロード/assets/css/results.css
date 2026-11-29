@@ -148,3 +148,10 @@ body.theme-results{word-break:auto-phrase;text-wrap:pretty}
 }
 .r-grid.solo .r-hala{font-size:16.5px;font-weight:700;color:#2F4A2C;line-height:1.5;margin-top:2px}
 .r-grid.solo .r-hala .r-sensei{font-size:14px;font-weight:500;color:#5f6155;margin-top:1px}
+.r-hula-band h2{font-weight:800}
+@media(max-width:820px){
+  .r-hula-band{--shade:linear-gradient(180deg,rgba(14,22,12,.05) 0,rgba(14,22,12,.35) 40%,rgba(14,22,12,.86) 100%)}
+  .r-hula-band h2{font-size:clamp(42px,15vw,68px);text-shadow:0 2px 3px rgba(0,0,0,.9),0 4px 18px rgba(0,0,0,.85),0 0 32px rgba(0,0,0,.6)}
+  .r-hula-band h2 .ln:first-child{color:#F6DD8E}
+}
+@media(max-width:820px){.r-hula-band h2 .ln:first-child{color:#fff}}
