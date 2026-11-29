@@ -146,3 +146,5 @@ body.theme-results{word-break:auto-phrase;text-wrap:pretty}
   .r-hula-band h2{font-size:clamp(40px,14vw,64px);line-height:1.08;letter-spacing:.01em}
   .r-hula-band h2 .ln{display:block}
 }
+.r-grid.solo .r-hala{font-size:16.5px;font-weight:700;color:#2F4A2C;line-height:1.5;margin-top:2px}
+.r-grid.solo .r-hala .r-sensei{font-size:14px;font-weight:500;color:#5f6155;margin-top:1px}
