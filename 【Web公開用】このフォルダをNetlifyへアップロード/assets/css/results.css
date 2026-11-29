@@ -132,3 +132,17 @@ body.theme-results{word-break:auto-phrase;text-wrap:pretty}
 .r-card h3{font-size:clamp(25px,3.2vw,32px);line-height:1.25;margin:0 0 16px;padding-bottom:12px;border-bottom:2px solid #E4DDC8;letter-spacing:.01em}
 .r-sub-title{font-size:clamp(24px,3vw,30px)}
 .r-hula-band h2{letter-spacing:.04em;white-space:nowrap;font-size:clamp(32px,8.6vw,64px)}
+@media(max-width:820px){
+  .r-hula-band{min-height:0;height:250px;--pos:center 38%;--shade:linear-gradient(180deg,rgba(14,22,12,.25) 0,rgba(14,22,12,.55) 55%,rgba(14,22,12,.88) 100%)}
+  .r-hula-band .wrap{padding-block:0 24px}
+  .r-hula-band h2{font-size:clamp(32px,9.3vw,56px);letter-spacing:.02em}
+}
+@media(max-width:820px){
+  .r-hula-band{background-image:url(../images/results/banner-m.jpg)!important;background-size:cover;background-position:center;height:260px;--shade:linear-gradient(180deg,rgba(14,22,12,0) 0,rgba(14,22,12,.1) 50%,rgba(14,22,12,.72) 100%)}
+  .r-hula-band h2{text-shadow:0 2px 6px rgba(0,0,0,.8),0 3px 18px rgba(0,0,0,.7)}
+}
+@media(max-width:820px){
+  .r-hula-band{height:300px}
+  .r-hula-band h2{font-size:clamp(40px,14vw,64px);line-height:1.08;letter-spacing:.01em}
+  .r-hula-band h2 .ln{display:block}
+}
