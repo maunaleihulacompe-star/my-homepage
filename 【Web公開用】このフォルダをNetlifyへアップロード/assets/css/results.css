@@ -180,3 +180,6 @@ body.theme-results{word-break:auto-phrase;text-wrap:pretty}
 .r-overall h2{font-family:Georgia,"Times New Roman",serif;font-weight:800;letter-spacing:.03em}
 .r-kana{margin:6px 0 0;font-size:clamp(13px,3.6vw,17px);font-weight:700;letter-spacing:.18em;color:#F2DC9B;text-shadow:0 2px 8px rgba(0,0,0,.85);text-align:center}
 .r-photo-head .r-kana{margin:8px 0 0}
+.r-photo-head{background:linear-gradient(135deg,#1a2216,#2b3a26)}
+.r-pnote{margin:12px 0 0;font-size:13px;color:#F2DC9B;text-shadow:0 2px 8px rgba(0,0,0,.85)}
+.r-pnote[hidden]{display:none}
