@@ -156,20 +156,14 @@ body.theme-results{word-break:auto-phrase;text-wrap:pretty}
 }
 @media(max-width:820px){.r-hula-band h2 .ln:first-child{color:#fff}}
 /* フォト・コンテスト見出し：審査に入らなかった作品も背景に流す */
-@keyframes r-flow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .r-photo-head{position:relative;isolation:isolate;overflow:hidden;min-height:400px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:#1a2216}
-.r-photo-head .p-bg{position:absolute;inset:0;z-index:-2;display:flex;flex-direction:column;gap:6px}
-.r-photo-head::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(12,18,10,.72) 0,rgba(12,18,10,.5) 55%,rgba(12,18,10,.38) 100%)}
-.p-row{display:flex;flex:1 1 0;min-height:0;width:max-content;animation:r-flow 110s linear infinite;will-change:transform}
-.p-row.rev{animation-direction:reverse;animation-duration:130s}
-.p-row img{display:block;flex:none;height:100%;width:auto;margin-right:6px}
 .r-photo-head .wrap{padding:50px 24px;width:auto}
 .r-photo-head .r-eyebrow{color:var(--gold2)}
 .r-photo-head .r-title{color:#fff;margin:0;text-shadow:0 2px 6px rgba(0,0,0,.8),0 3px 22px rgba(0,0,0,.7)}
 .r-photo-head .r-judge{color:#fff;margin:14px 0 0;text-shadow:0 2px 8px rgba(0,0,0,.8)}
 .r-photo-sec{padding-top:56px}
 @media(max-width:820px){.r-photo-head{min-height:300px}.r-photo-head .wrap{padding:36px 18px}}
-@media(prefers-reduced-motion:reduce){.p-row{animation:none}}
+@media(prefers-reduced-motion:reduce){}
 .r-photo-head h2.r-title{color:#fff;margin:0;font-size:clamp(34px,6vw,60px);letter-spacing:.06em}
 .r-photo-head h2.r-title{font-family:Georgia,"Times New Roman",serif;font-weight:800;letter-spacing:.04em;font-size:clamp(40px,8vw,64px)}
 .r-lei-strip h2{font-family:Georgia,"Times New Roman",serif;font-weight:800;letter-spacing:.04em;font-size:clamp(40px,8vw,64px)}
@@ -183,3 +177,12 @@ body.theme-results{word-break:auto-phrase;text-wrap:pretty}
 .r-photo-head{background:linear-gradient(135deg,#1a2216,#2b3a26)}
 .r-pnote{margin:12px 0 0;font-size:13px;color:#F2DC9B;text-shadow:0 2px 8px rgba(0,0,0,.85)}
 .r-pnote[hidden]{display:none}
+/* フォトコンテストの背景：入賞以外の作品を、動かさず・切らずに並べる */
+.r-photo-head{flex-direction:column;min-height:0;gap:6px;padding:6px}
+.r-photo-head .p-bg{display:flex;gap:6px;width:100%;max-width:620px;opacity:.55}
+.r-photo-head .p-bg img{display:block;flex:var(--r) 1 0;min-width:0;width:100%;height:auto;aspect-ratio:var(--r)}
+.r-photo-head .wrap{padding:34px 18px}
+@media(max-width:560px){.r-photo-head{gap:4px;padding:4px}.r-photo-head .p-bg{gap:4px}.r-photo-head .wrap{padding:26px 14px}}
+/* 受賞作品を大きく目立たせる */
+.r-gallery-top{max-width:1100px}
+.r-gallery-top .r-mat{padding:5.5%}

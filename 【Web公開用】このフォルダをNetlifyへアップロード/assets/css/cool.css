@@ -84,10 +84,6 @@ body .c-thanks .hero-thanks .mahalo{margin-top:1em;font-family:var(--c-en);font-
 .c-band{overflow:hidden}
 .c-band-bg{position:absolute;left:0;right:0;top:-12%;bottom:-12%;z-index:-2;background-size:cover;animation:c-drift 13s ease-in-out infinite alternate;filter:brightness(1.07) saturate(1.1)}
 @keyframes c-drift{from{transform:scale(1.02)}to{transform:scale(1.16) translateX(-2.5%)}}
-.r-lei-strip .strip i{animation:c-zoom 9s ease-in-out infinite alternate}
-.r-lei-strip .strip i:nth-child(even){animation-delay:-4.5s}
-.r-lei-strip .strip{overflow:hidden}
-@keyframes c-zoom{from{background-size:auto 100%}to{background-size:auto 124%}}
 
 /* HOME 結果 */
 body .h-results{padding:clamp(100px,15vw,190px) 0;--shade:linear-gradient(90deg,rgba(18,44,20,.78) 0,rgba(18,44,20,.46) 48%,rgba(18,44,20,0) 100%)}
@@ -171,7 +167,7 @@ body .alt,body:not(.theme-home) .alt,body.theme-home .alt{background:var(--c-bg2
 .c-rv.in{opacity:1;transform:none}
 body .r-card.c-rv.in:hover{transform:translateY(-6px);transition-delay:0s}
 @media(prefers-reduced-motion:reduce){
-  .c-slide.move,.c-band-bg,.c-thanks::before,.c-thanks::after,.r-lei-strip .strip i,body .flyer,body .page-hero{animation:none!important}
+  .c-slide.move,.c-band-bg,.c-thanks::before,.c-thanks::after,body .flyer,body .page-hero{animation:none!important}
   .c-rv{opacity:1;transform:none;transition:none}
 }
 @media print{.c-rv{opacity:1;transform:none}}
