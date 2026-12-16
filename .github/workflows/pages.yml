@@ -24,7 +24,7 @@ jobs:
         run: |
           mkdir _site
           cp -r "【Web公開用】このフォルダをNetlifyへアップロード/." _site/
-          rm -rf _site/backend _site/*.txt
+          rm -rf _site/backend "_site/README.txt" "_site/最初にお読みください.txt" _site/_redirects
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

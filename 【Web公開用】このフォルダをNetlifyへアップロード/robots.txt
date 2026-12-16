@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maunalei2026.netlify.app/sitemap.xml
+Sitemap: https://maunaleihulacompe-star.github.io/my-homepage/sitemap.xml
