@@ -1,0 +1,33 @@
+# GitHub Pages に公開する（練習・2026-12-16）
+# 【Web公開用】フォルダの中身だけを出す。backend と説明の .txt は出さない。
+name: GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 公開するファイルをまとめる
+        run: |
+          mkdir _site
+          cp -r "【Web公開用】このフォルダをNetlifyへアップロード/." _site/
+          rm -rf _site/backend _site/*.txt
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
